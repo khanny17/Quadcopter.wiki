@@ -6,7 +6,7 @@ We use the accelerometer and the gyroscope together to measure the pitch of the 
 
 For more information on how we are getting degree values from the readings of the accelerometer and the gyroscope, see this page: [Getting Degrees from our Sensors ](https://github.com/khanny17/Quadcopter/wiki/Getting-degrees-from-our-IMU-sensors)
 
-There are two main ways to combine the values from the accelerometer and gyroscope once we have them. The simplest way, which is currently being used, is called a Complementary Filter. You take some number from [0-1] (call it "K") and calculate your combined reading with the following equation:
+There are two main ways to combine the values from the accelerometer and gyroscope once we have them. The simplest way, which is currently being used, is called a Complementary Filter. You take some number from \[0-1\] (call it "K") and calculate your combined reading with the following equation:
 
 `degree = K * gyroscope_value + (1-K)*accelerometer_value`
 
