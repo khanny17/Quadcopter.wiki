@@ -1,3 +1,7 @@
+This is a walkthrough of the theory behind how our program works.
+
+
+
 The high level flow for stabilizing the Quadrotor works something like this:
 
 1: [Measure the Current Orientation](https://github.com/khanny17/Quadcopter/wiki/Measuring-Orientation)
